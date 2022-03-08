@@ -16,7 +16,7 @@ Three parts of the webinar:
 - [Part # 2: Teaching a Python bot to understand text](https://live.skillbox.ru/webinars/code/uchim-bota-na-python-ponimat-tekst040322/)
 - [Part # 3: Summing up](https://live.skillbox.ru/webinars/code/iskusstvennyi-intellekt-na-python-podvodim-itogi050322/)
 
-The webinar is similar to [How to draw an owl meme](https://i.imgur.com/rCr9A.png) but is free and good to start with.
+The webinar is similar to the [How-to-draw-an-owl meme](https://i.imgur.com/rCr9A.png) but is free and good to start with.
 
 # Logo
 ![image](https://user-images.githubusercontent.com/100802205/157321940-2fe8918d-26b6-4e77-b245-c9e4504de045.png)
