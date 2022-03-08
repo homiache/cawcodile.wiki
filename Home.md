@@ -5,8 +5,15 @@ Cawcodile is a bot-assistant with the beginnings of AI. The idea is to have a to
 The main user story is:
 > I want to write in the console "update code" or "get new code" and get the latest code from the predefined repositories.
 
-# Current state
-One file prototype, no architecture, no tests, many vulnerabilities (for example, a ZeroDivisionError is possible).
+# Latest updates
+2022.03.09 One file prototype is created. No architecture, no tests, many vulnerabilities (for example, a ZeroDivisionError is possible).
+
+# Future steps
+* Move bot configuration to the separate file.
+* Move model creation function to the separate file
+* Store already prepared model in a separate file.
+* Fix obvious vulnerabilities.
+* Write first test.
 
 # History
 The first prototype was made on the basis of a five hours webinar "A chatbot with artificial intelligence written in Python (for beginners)" by the SkillBox platform.
