@@ -6,7 +6,7 @@ The main user story is:
 > I want to write in the console "update code" or "get new code" and get the latest code from the predefined repositories.
 
 # Latest updates
-2022.03.09 One file prototype is created. No architecture, no tests, many vulnerabilities (for example, a ZeroDivisionError is possible).
+_2022.03.09_ One file prototype is created. No architecture, no tests, many vulnerabilities (for example, a ZeroDivisionError is possible).
 
 # Future steps
 * Move bot configuration to the separate file.
