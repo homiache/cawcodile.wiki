@@ -6,7 +6,7 @@ The main user story is:
 > I want to write in the console "update code" or "get new code" and get the latest code from the predefined repositories.
 
 # Current state
-Prototype, no architecture, no tests, many vulnerabilities (for example, a ZeroDivisionError is possible).
+One file prototype, no architecture, no tests, many vulnerabilities (for example, a ZeroDivisionError is possible).
 
 # History
 The first prototype was made on the basis of a five hours webinar "A chatbot with artificial intelligence written in Python (for beginners)" by the SkillBox platform.
